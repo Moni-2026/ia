@@ -10,3 +10,7 @@ Este repositorio contiene proyectos personales de exploración con IA, incluyend
 
 - Python 3.10+
 - Git
+
+## Licencia
+
+MIT
